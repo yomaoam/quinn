@@ -167,15 +167,14 @@
       position: relative;
       margin-top: 2.5rem;
       display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 1rem;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.6rem;
       align-items: start;
     }
     /* the wave: each card sits at its own height, as on the map */
     .trail > :nth-child(1) { margin-top: 9rem; }
     .trail > :nth-child(2) { margin-top: 0; }
-    .trail > :nth-child(3) { margin-top: 14.5rem; }
-    .trail > :nth-child(4) { margin-top: 6.2rem; }
+    .trail > :nth-child(3) { margin-top: 12rem; }
 
     /* padding has to clear the polygon's inward corners plus the wobble filter's
        displacement, or the drawn edge cuts through the text */
@@ -199,8 +198,6 @@
       box-shadow: 0 2px 0 rgba(26, 34, 23, 0.16);
     }
     .card__body { display: grid; grid-template-columns: 37% minmax(0, 1fr); gap: 0.8rem; align-items: start; }
-    .card--stack .card__body { grid-template-columns: minmax(0, 1fr); gap: 0.55rem; }
-    .card--stack .card__art { max-width: 78%; margin: 0 auto; }
     .card__art { padding-top: 0.5rem; }
     .card__art img { width: 100%; height: auto; }
 
@@ -228,9 +225,8 @@
     .connect { position: absolute; z-index: 2; pointer-events: none; }
     .connect path { fill: none; stroke: var(--rust); stroke-width: 3; stroke-dasharray: 11 10; stroke-linecap: round; }
     .connect polygon { fill: var(--rust); }
-    .connect--a { left: 21%;   top: 5.9rem;  width: 120px; height: 100px; }
-    .connect--b { left: 48.3%; top: 9.9rem;  width: 130px; height: 100px; }
-    .connect--c { left: 71.8%; top: 16.9rem; width: 130px; height: 110px; }
+    .connect--a { left: 24%;   top: 2.9rem;  width: 120px; height: 100px; }
+    .connect--b { left: 65.9%; top: 5.6rem;  width: 130px; height: 100px; }
 
     .stamp {
       display: block;
@@ -266,8 +262,7 @@
       .trail { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.2rem 1.4rem; }
       .trail > :nth-child(1) { margin-top: 3rem; }
       .trail > :nth-child(2) { margin-top: 0; }
-      .trail > :nth-child(3) { margin-top: 3rem; }
-      .trail > :nth-child(4) { margin-top: 0; }
+      .trail > :nth-child(3) { margin-top: 0; }
       .connect { display: none; }
     }
 
@@ -417,22 +412,6 @@
             </div>
           </article>
 
-          <article class="card card--stack">
-            <svg class="card__frame" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
-              <path d="M3.5,9 L9,2.5 L53,2 L92,4 L97,12 L95.5,49 L98,86 L95,96.5 L42,98 L5,96 L2,86 L4,46 Z" />
-            </svg>
-            <span class="card__num">04</span>
-            <div class="card__body">
-              <div class="card__art"><img src="assets/icon-cave.webp" width="512" height="512" alt="" loading="lazy" /></div>
-              <div>
-                <h3>The Cave</h3>
-                <span class="domain">thecave.quinn.ie</span>
-                <p>A web based platform game.</p>
-                <a class="visit" href="https://thecave.quinn.ie">Visit The Cave <svg aria-hidden="true"><use href="#i-arrow" /></svg></a>
-              </div>
-            </div>
-          </article>
-
           <svg class="connect connect--a" viewBox="0 0 120 100" aria-hidden="true">
             <path d="M8,88 C32,74 36,40 92,27" />
             <polygon points="110,14 97,34 87,20" />
@@ -440,10 +419,6 @@
           <svg class="connect connect--b" viewBox="0 0 130 100" aria-hidden="true">
             <path d="M8,12 C48,20 78,44 106,73" />
             <polygon points="122,92 99,79 113,67" />
-          </svg>
-          <svg class="connect connect--c" viewBox="0 0 130 110" aria-hidden="true">
-            <path d="M8,95 C46,103 72,70 99,37" />
-            <polygon points="114,18 106,43 92,31" />
           </svg>
         </div>
 
